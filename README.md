@@ -1,35 +1,24 @@
-# pymongo-api
-
 ## Как запустить
 
-Запускаем mongodb и приложение
+Переходим в каталог `sharding-repl-cache`
+```shell
+cd ./sharding-repl-cache
+```
+
+Запускаем docker compose
 
 ```shell
 docker compose up -d
 ```
 
-Заполняем mongodb данными
+Конфигурируем элементы mongoDb и заполняем данными
 
 ```shell
-./scripts/mongo-init.sh
+./scripts/sharding-repl-cache-init.sh
 ```
 
 ## Как проверить
 
-### Если вы запускаете проект на локальной машине
-
 Откройте в браузере http://localhost:8080
 
-### Если вы запускаете проект на предоставленной виртуальной машине
-
-Узнать белый ip виртуальной машины
-
-```shell
-curl --silent http://ifconfig.me
-```
-
-Откройте в браузере http://<ip виртуальной машины>:8080
-
-## Доступные эндпоинты
-
-Список доступных эндпоинтов, swagger http://<ip виртуальной машины>:8080/docs
+Список доступных эндпоинтов, swagger http://localhost:8080/docs
